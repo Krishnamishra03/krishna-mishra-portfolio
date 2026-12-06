@@ -60,7 +60,7 @@ export function ResumeModal({ children }: { children: React.ReactNode }) {
                 <div className="flex items-center gap-2">
                   <a
                     href={absoluteUrl}
-                    download="Krishna_Kumar_Mishra_Resume.pdf"
+                    download={resumeAsset.original_filename}
                     className="inline-flex items-center gap-2 rounded-xl bg-foreground px-4 py-2 text-xs font-semibold text-background transition-all hover:opacity-90 active:scale-95"
                   >
                     <Download className="h-3.5 w-3.5" />

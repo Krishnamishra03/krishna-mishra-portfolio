@@ -8,6 +8,8 @@ export const Route = createFileRoute("/")({
       { name: "description", content: "Portfolio of Krishna Mishra: full-stack web platforms, mobile apps, AI integrations. Care Connect, Rail-Vision AI, Gyan AI, and more." },
       { property: "og:title", content: "Krishna Mishra — Software Engineer & Full Stack Developer" },
       { property: "og:description", content: "Full-stack and mobile engineering portfolio crafted with precision." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "/" },
     ],
     links: [{ rel: "canonical", href: "/" }],
