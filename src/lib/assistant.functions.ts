@@ -42,7 +42,7 @@ PROJECTS:
 5. Kailora Wallpaper — mobile wallpaper app with premium wallpapers, categories, favorites, downloads.
 6. Gyan AI — smart agriculture assistant: voice assistant, image recognition, AI chatbot.
 
-CERTIFICATES: Oracle, AWS, HackerRank, Kaggle, Cisco certifications, plus a hackathon certificate and an MNIT workshop.
+CERTIFICATES: Oracle, AWS, HackerRank, Kaggle, Cisco, Anthropic (Claude 101) certifications, plus a hackathon certificate and an MNIT workshop.
 
 STATS: 20+ projects shipped, 5+ clients served, 15+ technologies, 100+ GitHub commits.
 `;

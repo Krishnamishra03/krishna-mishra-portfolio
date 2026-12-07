@@ -30,6 +30,15 @@ type Cert = {
 
 const certs: Cert[] = [
   {
+    title: "Claude 101",
+    issuer: "Anthropic",
+    year: "Dec 2026",
+    id: "052794d5c3f8",
+    skills: ["Claude", "AI", "Prompting"],
+    accent: "oklch(0.74 0.14 45)",
+    url: "https://academy.claude.com/verify/052794d5c3f8ccc0e38d2e8746213548",
+  },
+  {
     title: "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
     issuer: "Oracle",
     year: "Sep 2025",
@@ -172,7 +181,7 @@ export function Certificates() {
           />
           <div className="hidden items-center gap-3 pb-14 md:flex">
             <span className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
-              Issued · 2024 → 2025
+              Issued · 2024 → 2026
             </span>
             <span className="h-px w-16 bg-gradient-to-r from-aurora to-transparent" />
           </div>
