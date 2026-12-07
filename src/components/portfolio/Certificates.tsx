@@ -6,6 +6,7 @@ import kaggleLogo from "@/assets/kaggle-logo.png.asset.json";
 import hackerrankLogo from "@/assets/hackerrank-logo.png.asset.json";
 import oracleLogo from "@/assets/oracle-logo.png.asset.json";
 import awsLogo from "@/assets/aws-logo.png.asset.json";
+import claudeLogo from "@/assets/claude-logo.png.asset.json";
 import { SectionHeader } from "./Section";
 
 const LOGO_ISSUERS = new Set([
@@ -37,6 +38,7 @@ const certs: Cert[] = [
     skills: ["Claude", "AI", "Prompting"],
     accent: "oklch(0.74 0.14 45)",
     url: "https://academy.claude.com/verify/052794d5c3f8ccc0e38d2e8746213548",
+    image: claudeLogo.url,
   },
   {
     title: "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
